@@ -1,0 +1,23 @@
+/CURRENT_STATUS.md
+/frontend/node_modules
+/frontend/.next
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+
+# Virtual environments
+backend/venv/
+/backend/.env
+/backend/.env.example
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
